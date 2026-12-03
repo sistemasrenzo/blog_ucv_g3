@@ -72,7 +72,7 @@
                     <a href="#articulo" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-ucv-navy hover:bg-slate-100 transition">Artículo Adaptado</a>
                     <a href="#video-exposicion" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-ucv-navy hover:bg-slate-100 transition">Video Exposición</a>
                     <a href="#problema" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-ucv-navy hover:bg-slate-100 transition">Formulación del Problema</a>
-                    <a href="#autores-auditoria" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-ucv-navy hover:bg-slate-100 transition">Autores y Auditoría</a>
+                    <a href="#autores-auditoria" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-ucv-navy hover:bg-slate-100 transition">Autores</a>
                 </nav>
 
                 <!-- Botón Menú Móvil -->
@@ -370,209 +370,82 @@
         </div>
     </section>
 
-    <!-- 5. EQUIPO DE INVESTIGACIÓN, RESUMEN BILINGÜE Y AUDITORÍA TÉCNICA -->
-    <section id="autores-auditoria" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16 space-y-8">
-        
-        <!-- Bloque de Resumen / Abstract Bilingüe Desplegable -->
-        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 sm:p-8">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-4 mb-5">
-                <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-ucv-red">Síntesis Científica</span>
-                    <h2 class="font-serif text-xl sm:text-2xl font-bold text-ucv-navy">Resumen y Abstract del Estudio</h2>
-                </div>
-                <!-- Selector de idioma -->
-                <div class="inline-flex rounded-xl bg-slate-100 p-1 self-start">
-                    <button id="btn-es" onclick="toggleAbstract('es')" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-ucv-navy text-white transition cursor-pointer">
-                        Español
-                    </button>
-                    <button id="btn-en" onclick="toggleAbstract('en')" class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-ucv-navy transition cursor-pointer">
-                        English (Abstract)
-                    </button>
-                </div>
-            </div>
-
-            <!-- Contenido Español -->
-            <div id="abstract-es" class="text-sm sm:text-base text-slate-700 leading-relaxed space-y-3">
-                <p>
-                    El presente estudio apoya al cumplimiento del <strong>Objetivo de Desarrollo Sostenible 4</strong>, referido a la educación de calidad, mediante el planteamiento de una estrategia didáctica orientada a fortalecer la comunicación oral en inglés de los alumnos del nivel A1 de un centro de idiomas universitario de Huancayo.
-                </p>
-                <p>
-                    En lo metodológico, se adoptó el paradigma sociocrítico con enfoque cualitativo, de tipo aplicado en el campo educativo y con un diseño no experimental. La muestra estuvo integrada por 44 participantes, entre estudiantes y docentes, a quienes se les aplicaron cuestionarios, observación estructurada y entrevistas semiestructuradas. Los principales hallazgos evidenciaron que el <strong>70,5 %</strong> del alumnado se ubica en un nivel medio de competencia oral, y que la comunicación interactiva constituye la subcategoría con menor desarrollo, pues solo el <strong>27,3 %</strong> alcanzó un nivel alto. Del mismo modo, se identificaron vacíos en el empleo de estrategias de compensación y en la reflexión metacognitiva dentro de la práctica docente del centro de idiomas.
-                </p>
-                <p>
-                    En consecuencia, se concluye que la propuesta didáctica, cuyo sustento se encuentra en el enfoque comunicativo y en el aprendizaje basado en tareas, atiende las necesidades detectadas en el estudio y obtuvo un <strong>98 % de validez</strong> mediante juicio de expertos.
-                </p>
-                <div class="pt-3 flex flex-wrap gap-2 items-center">
-                    <span class="text-xs font-bold text-ucv-navy">Palabras clave:</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Estrategia didáctica</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Comunicación oral</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Enfoque comunicativo</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Aprendizaje basado en tareas</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Nivel A1</span>
-                </div>
-            </div>
-
-            <!-- Contenido Inglés -->
-            <div id="abstract-en" class="hidden text-sm sm:text-base text-slate-700 leading-relaxed space-y-3">
-                <p>
-                    This study supports the achievement of <strong>Sustainable Development Goal 4</strong>, which refers to quality education, by proposing a teaching strategy aimed at strengthening oral communication in English among A1-level students at a university language center in Huancayo.
-                </p>
-                <p>
-                    Methodologically, the study adopted the sociocritical paradigm with a qualitative approach, applied educational research type, and a non-experimental design. The sample consisted of 44 participants, including students and teachers, to whom questionnaires, structured observation, and semi-structured interviews were administered. The main findings showed that <strong>70.5%</strong> of the students are at an intermediate level of oral competence, and that interactive communication is the least developed subcategory, with only <strong>27.3%</strong> reaching a high level. Likewise, gaps were identified in the use of compensation strategies and in metacognitive reflection within the teaching practice of the language center.
-                </p>
-                <p>
-                    Consequently, it is concluded that the didactic proposal, which is grounded in the communicative approach and task-based learning, addresses the needs identified in the study and obtained <strong>98% validity</strong> through expert judgment.
-                </p>
-                <div class="pt-3 flex flex-wrap gap-2 items-center">
-                    <span class="text-xs font-bold text-ucv-navy">Keywords:</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Teaching strategy</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Oral communication</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Communicative approach</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Task-based learning</span>
-                    <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">A1 level</span>
-                </div>
-            </div>
-        </div>
-
-        <!-- Grid: Equipo de Investigación + Auditoría Técnica Web -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+    <!-- 5. EQUIPO DE INVESTIGACIÓN -->
+    <section id="autores-auditoria" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm">
             
-            <!-- Equipo de Investigación (7 columnas) -->
-            <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
-                <span class="text-xs font-bold uppercase tracking-wider text-ucv-red">Créditos Académicos</span>
-                <h2 class="font-serif text-2xl font-bold text-ucv-navy mt-1 mb-1">Equipo de Investigación</h2>
-                <p class="text-xs sm:text-sm text-slate-600 mb-6">
-                    Educación en Idiomas - Inglés, I Ciclo • Universidad César Vallejo (Lima Norte - 2026)
+            <!-- Encabezado centrado -->
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="inline-block px-3 py-1 rounded-full bg-red-50 text-xs font-bold uppercase tracking-wider text-ucv-red mb-2">
+                    Créditos Académicos
+                </span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ucv-navy">
+                    Equipo de Investigación
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-2">
+                    Educación en Idiomas - Inglés, I Ciclo &bull; Universidad César Vallejo (Lima Norte - 2026)
                 </p>
+            </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-6">
-                    <!-- Autor 1 -->
-                    <div class="p-3.5 rounded-2xl bg-stone-50 border border-stone-200">
-                        <div class="font-bold text-sm text-ucv-navy">Silva Mego, Neyer</div>
-                        <a href="https://orcid.org/0009-0004-3295-6880" target="_blank" rel="noopener noreferrer" class="text-xs text-emerald-700 hover:underline font-medium block mt-1">
-                            ORCID: 0009-0004-3295-6880
-                        </a>
-                        <a href="mailto:neyersilva@ucvvirtual.edu.pe" class="text-xs text-slate-600 hover:text-ucv-navy block truncate mt-0.5">
-                            neyersilva@ucvvirtual.edu.pe
-                        </a>
+            <!-- Grid de Autores (2 columnas en tablet/PC para nombres largos) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                <!-- Autor 1 -->
+                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-stone-50/80 border border-stone-200/80 hover:border-slate-300 hover:bg-white hover:shadow-sm transition-all">
+                    <div class="w-9 h-9 rounded-full bg-ucv-navy/10 text-ucv-navy flex items-center justify-center font-bold text-xs shrink-0">
+                        SM
                     </div>
-
-                    <!-- Autor 2 -->
-                    <div class="p-3.5 rounded-2xl bg-stone-50 border border-stone-200">
-                        <div class="font-bold text-sm text-ucv-navy">Cañahua Lopez, Nayeli Yuliana</div>
-                        <a href="https://orcid.org/0009-0001-8660-7844" target="_blank" rel="noopener noreferrer" class="text-xs text-emerald-700 hover:underline font-medium block mt-1">
-                            ORCID: 0009-0001-8660-7844
-                        </a>
-                        <a href="mailto:nayelicanahua@ucvvirtual.edu.pe" class="text-xs text-slate-600 hover:text-ucv-navy block truncate mt-0.5">
-                            nayelicanahua@ucvvirtual.edu.pe
-                        </a>
-                    </div>
-
-                    <!-- Autor 3 -->
-                    <div class="p-3.5 rounded-2xl bg-stone-50 border border-stone-200">
-                        <div class="font-bold text-sm text-ucv-navy">Mendoza Pio, Rosmery</div>
-                        <a href="https://orcid.org/0009-0007-6886-834X" target="_blank" rel="noopener noreferrer" class="text-xs text-emerald-700 hover:underline font-medium block mt-1">
-                            ORCID: 0009-0007-6886-834X
-                        </a>
-                        <a href="mailto:rosmerymendoza@ucvvirtual.edu.pe" class="text-xs text-slate-600 hover:text-ucv-navy block truncate mt-0.5">
-                            rosmerymendoza@ucvvirtual.edu.pe
-                        </a>
-                    </div>
-
-                    <!-- Autor 4 -->
-                    <div class="p-3.5 rounded-2xl bg-stone-50 border border-stone-200">
-                        <div class="font-bold text-sm text-ucv-navy">Lipa Ugarte, Araceli Zarabeth</div>
-                        <a href="https://orcid.org/0009-0009-9552-976X" target="_blank" rel="noopener noreferrer" class="text-xs text-emerald-700 hover:underline font-medium block mt-1">
-                            ORCID: 0009-0009-9552-976X
-                        </a>
-                        <a href="mailto:alipa@ucvvirtual.edu.pe" class="text-xs text-slate-600 hover:text-ucv-navy block truncate mt-0.5">
-                            alipa@ucvvirtual.edu.pe
-                        </a>
-                    </div>
-
-                    <!-- Autor 5 -->
-                    <div class="p-3.5 rounded-2xl bg-stone-50 border border-stone-200">
-                        <div class="font-bold text-sm text-ucv-navy">Azañero Tuesta, Renzo Omar</div>
-                        <a href="https://orcid.org/0009-0008-1067-7038" target="_blank" rel="noopener noreferrer" class="text-xs text-emerald-700 hover:underline font-medium block mt-1">
-                            ORCID: 0009-0008-1067-7038
-                        </a>
-                        <a href="mailto:renzoazanero@ucvvirtual.edu.pe" class="text-xs text-slate-600 hover:text-ucv-navy block truncate mt-0.5">
-                            renzoazanero@ucvvirtual.edu.pe
-                        </a>
-                    </div>
-
-                    <!-- Autor 6 -->
-                    <div class="p-3.5 rounded-2xl bg-stone-50 border border-stone-200">
-                        <div class="font-bold text-sm text-ucv-navy">Velasquez Cerna, Xiomara</div>
-                        <a href="https://orcid.org/0009-0001-7999-2422" target="_blank" rel="noopener noreferrer" class="text-xs text-emerald-700 hover:underline font-medium block mt-1">
-                            ORCID: 0009-0001-7999-2422
-                        </a>
-                        <a href="mailto:xiomaravelasquez@ucvvirtual.edu.pe" class="text-xs text-slate-600 hover:text-ucv-navy block truncate mt-0.5">
-                            xiomaravelasquez@ucvvirtual.edu.pe
-                        </a>
-                    </div>
+                    <div class="font-semibold text-sm text-ucv-navy">Silva Mego, Neyer</div>
                 </div>
 
-                <!-- Asesora -->
-                <div class="p-4 rounded-2xl bg-blue-50/80 border border-blue-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                    <div>
-                        <span class="text-xs font-bold uppercase text-ucv-navy block">Asesora de Investigación</span>
-                        <span class="text-sm font-bold text-slate-900">Ph.D. Marllury Ynés Melgarejo Alcántara</span>
+                <!-- Autor 2 -->
+                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-stone-50/80 border border-stone-200/80 hover:border-slate-300 hover:bg-white hover:shadow-sm transition-all">
+                    <div class="w-9 h-9 rounded-full bg-ucv-navy/10 text-ucv-navy flex items-center justify-center font-bold text-xs shrink-0">
+                        CL
                     </div>
-                    <a href="https://orcid.org/0000-0002-4620-985X" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-800 bg-white px-3 py-1.5 rounded-full border border-blue-200 hover:bg-emerald-50 transition self-start sm:self-center">
-                        ORCID: 0000-0002-4620-985X
-                    </a>
+                    <div class="font-semibold text-sm text-ucv-navy">Cañahua Lopez, Nayeli Yuliana</div>
+                </div>
+
+                <!-- Autor 3 -->
+                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-stone-50/80 border border-stone-200/80 hover:border-slate-300 hover:bg-white hover:shadow-sm transition-all">
+                    <div class="w-9 h-9 rounded-full bg-ucv-navy/10 text-ucv-navy flex items-center justify-center font-bold text-xs shrink-0">
+                        MP
+                    </div>
+                    <div class="font-semibold text-sm text-ucv-navy">Mendoza Pio, Rosmery</div>
+                </div>
+
+                <!-- Autor 4 -->
+                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-stone-50/80 border border-stone-200/80 hover:border-slate-300 hover:bg-white hover:shadow-sm transition-all">
+                    <div class="w-9 h-9 rounded-full bg-ucv-navy/10 text-ucv-navy flex items-center justify-center font-bold text-xs shrink-0">
+                        LU
+                    </div>
+                    <div class="font-semibold text-sm text-ucv-navy">Lipa Ugarte, Araceli Zarabeth</div>
+                </div>
+
+                <!-- Autor 5 -->
+                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-stone-50/80 border border-stone-200/80 hover:border-slate-300 hover:bg-white hover:shadow-sm transition-all">
+                    <div class="w-9 h-9 rounded-full bg-ucv-navy/10 text-ucv-navy flex items-center justify-center font-bold text-xs shrink-0">
+                        AT
+                    </div>
+                    <div class="font-semibold text-sm text-ucv-navy">Azañero Tuesta, Renzo Omar</div>
+                </div>
+
+                <!-- Autor 6 -->
+                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-stone-50/80 border border-stone-200/80 hover:border-slate-300 hover:bg-white hover:shadow-sm transition-all">
+                    <div class="w-9 h-9 rounded-full bg-ucv-navy/10 text-ucv-navy flex items-center justify-center font-bold text-xs shrink-0">
+                        VC
+                    </div>
+                    <div class="font-semibold text-sm text-ucv-navy">Velasquez Cerna, Xiomara</div>
                 </div>
             </div>
 
-            <!-- Panel de Auditoría Técnica Web (5 columnas) -->
-            <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
-                <div>
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold mb-3">
-                        <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
-                        Auditoría Técnica Web Aprobada
-                    </div>
-                    <h2 class="font-serif text-xl font-bold text-ucv-navy mb-2">Verificación de Calidad Digital</h2>
-                    <p class="text-xs sm:text-sm text-slate-600 mb-5">
-                        Validación técnica según los estándares de accesibilidad y legibilidad académica de la UCV:
-                    </p>
-
-                    <!-- Indicadores interactivos de auditoría -->
-                    <ul class="space-y-3 text-xs sm:text-sm mb-6">
-                        <li class="p-3 rounded-xl bg-stone-50 border border-stone-200 flex items-start gap-2.5">
-                            <span class="text-emerald-600 font-bold text-base leading-none mt-0.5">✓</span>
-                            <div>
-                                <strong class="text-slate-900">Contraste WCAG AA / AAA (14.6:1):</strong>
-                                <span class="text-slate-600 block">Texto oscuro (#1e293b) sobre superficies claras (#fafaf9 / #ffffff) para óptima legibilidad.</span>
-                            </div>
-                        </li>
-                        <li class="p-3 rounded-xl bg-stone-50 border border-stone-200 flex items-start gap-2.5">
-                            <span class="text-emerald-600 font-bold text-base leading-none mt-0.5">✓</span>
-                            <div>
-                                <strong class="text-slate-900">Jerarquía Semántica H1 – H2 – H3:</strong>
-                                <span class="text-slate-600 block">Estructura ordenada con bloques cortos, conectores lógicos y viñetas escaneables.</span>
-                            </div>
-                        </li>
-                        <li class="p-3 rounded-xl bg-stone-50 border border-stone-200 flex items-start gap-2.5">
-                            <span class="text-emerald-600 font-bold text-base leading-none mt-0.5">✓</span>
-                            <div>
-                                <strong class="text-slate-900">Regla de los 3 Clics (Acceso en 1 clic):</strong>
-                                <span class="text-slate-600 block">Navegación directa desde el menú superior hacia cualquier apartado del blog.</span>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Herramienta para copiar HTML limpio -->
-                <div class="pt-4 border-t border-slate-200">
-                    <button onclick="copyCleanHTML()" class="w-full py-3.5 px-4 rounded-xl bg-ucv-navy hover:bg-ucv-navyLight text-white font-bold text-sm transition flex items-center justify-center gap-2 cursor-pointer shadow-sm">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-                        Copiar Código HTML para Netlify / Blogger
-                    </button>
-                    <p id="copy-feedback" class="text-xs text-center text-emerald-700 font-semibold mt-2 hidden">
-                        ¡Código HTML copiado con éxito! Listo para guardar como index.html o pegar en Blogger.
-                    </p>
-                </div>
+            <!-- Asesora (centrada y destacada) -->
+            <div class="p-5 rounded-2xl bg-blue-50/70 border border-blue-200/80 text-center">
+                <span class="text-xs font-bold uppercase tracking-wider text-ucv-navy block mb-1">
+                    Asesora de Investigación
+                </span>
+                <span class="text-base font-bold text-slate-900">
+                    Ph.D. Marllury Ynés Melgarejo Alcántara
+                </span>
             </div>
 
         </div>
